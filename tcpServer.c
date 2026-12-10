@@ -380,7 +380,7 @@ int cancellazione_messaggio(int conn_s, char* user, char* uf){
 	int x;
 	FILE* f;
 	FILE* fappoggio;
-	char out[MAX_LINE];
+	char out[1024];
 	char uappoggio[64];
 	char* endptr;
 
@@ -488,7 +488,7 @@ void inizialize_sem(){
 
 	FILE* f;
 	char buffer[MAX_LINE];
-	char sem_name[64];
+	char sem_name[1024];
 
 	f=fopen("users.txt","r");
 	if(f==NULL){
